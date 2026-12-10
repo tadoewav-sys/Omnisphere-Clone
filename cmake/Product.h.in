@@ -1,0 +1,7 @@
+#pragma once
+
+namespace nexus::product
+{
+inline constexpr auto name = "@NEXUS_PRODUCT_NAME@";
+inline constexpr auto version = "@NEXUS_VERSION@";
+}
